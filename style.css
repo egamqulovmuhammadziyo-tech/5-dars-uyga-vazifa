@@ -1,0 +1,188 @@
+/* open-sans-regular - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/open-sans-v44-latin-regular.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* open-sans-700 - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/open-sans-v44-latin-700.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+
+
+
+* {
+  margin: auto;
+  padding: auto;
+  box-sizing: border-box;
+  transition: 0.5s;
+  color: #222222;
+}
+
+
+img {
+
+  display: flex;
+}
+
+
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+
+}
+
+
+ul,
+ol {
+  list-style-type: none;
+}
+
+body {
+
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #222222;
+  margin-top: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+  max-width: 1160px;
+  width: 100%;
+  transition: 0.5s;
+}
+
+
+
+
+.header_1 {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo span {
+  font-size: 24px;
+  font-weight: 600;
+  color: #222222;
+  transition: 0.5s;
+}
+
+.header__logo:hover span {
+
+  color: #DE2E54;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header__nav {}
+
+.header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.list__item__link {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+  transition: 0.5s;
+  letter-spacing: 2px;
+}
+.li{
+ gap: 64px;
+  display: flex;
+}
+.list__item__link:hover {
+
+  color: #DE2E54;
+
+}
+.con1 {
+width: 100%;
+  background-color: #0EB4C1;
+}
+.header__nav__list__item {}
+
+.header__btn {
+
+}
+
+ .btn:hover{
+  color: #DE2E54;
+  background-color: transparent;
+  
+}
+.btn{
+  display: flex;
+    border: 2px solid;
+  padding: 12px 24px;
+  border-radius: 8px;
+
+  border-color: #DE2E54;
+  font-size: 15px;  background-color: #DE2E54;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.btn2{
+ display: flex;
+    border: 2px solid;
+  padding: 12px 24px;
+  border-radius: 8px;
+
+  border-color: #DE2E54;
+  font-size: 15px;
+  background-color: #DE2E54;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.btn2:hover{
+  color: #DE2E54;
+  background-color: transparent;
+  
+}
+.ul{
+  display: flex;
+  flex-direction: column;
+  gap: 80px ;
+}
+.li__item{
+  display: flex;
+  flex-direction: column;
+   max-width: 600px;
+   text-align: start;
+   width: 100%;
+gap: 24px;
+}
+.li__item h3{
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 120%;
+}
